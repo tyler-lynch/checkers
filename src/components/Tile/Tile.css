@@ -6,13 +6,18 @@
 }
 
 
-.Tile .img {
-    display: none;
+.Tile .piece {
+    background-repeat: no-repeat;
+    width: 75px;
+    height: 75px;
+    background-size: 60px;
+    background-position: center;
 }
 
+.Tile .piece:hover {
+    cursor: grab;
+}
 
-.Tile .img[src] {
-   display: block;
-   height: 60px;
-   width: 60px;
- }
+.Tile .piece:active {
+    cursor: grabbing;
+}
