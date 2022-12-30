@@ -1,4 +1,18 @@
 .Tile {
     height: 100%;
     width: 100%;
+    display: grid;
+    place-content: center;
 }
+
+
+.Tile .img {
+    display: none;
+}
+
+
+.Tile .img[src] {
+   display: block;
+   height: 60px;
+   width: 60px;
+ }

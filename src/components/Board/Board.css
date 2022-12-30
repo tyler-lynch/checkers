@@ -2,8 +2,8 @@
     display: grid;
     height: 600px;
     width: 600px;
-    grid-template-columns: auto;
-    grid-template-rows: auto;
+    grid-template-columns: repeat(8, 75px);
+    grid-template-rows: repeat(8, 75px);
     grid-template-areas: 
     "a8 b8 c8 d8 e8 f8 g8 h8"
     "a7 b7 c7 d7 e7 f7 g7 h7"
