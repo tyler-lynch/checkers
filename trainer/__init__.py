@@ -1,0 +1,1 @@
+"""PyTorch Checkers trainer package."""

@@ -1,0 +1,17 @@
+[project]
+name = "checkers-evo-trainer"
+version = "0.1.0"
+description = "CUDA-parallelized survival-of-the-fittest neuroevolution trainer for American Checkers"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2.0",
+    "numpy>=1.24.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
