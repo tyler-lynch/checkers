@@ -2,6 +2,8 @@
 
 Playable American Checkers in the browser with a survival-of-the-fittest neural net AI and a live training visualizer. The trainer runs on PyTorch and parallelizes game simulation across NVIDIA CUDA GPUs (also works on Apple MPS and CPU).
 
+Play online: https://tyler-lynch.github.io/checkers/
+
 ![Checkers gameplay and live training visualizer](docs/demo.gif)
 
 ## Run the web app

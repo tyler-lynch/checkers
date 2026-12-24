@@ -20,7 +20,7 @@ export default function App() {
 
   useEffect(() => {
     let alive = true;
-    fetch('/models/champion.json')
+    fetch(`${import.meta.env.BASE_URL}models/champion.json`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data: ModelWeightsJSON | null) => {
         if (alive && data && data.format === 'checkers-evo-mlp-v1') {
@@ -125,6 +125,11 @@ export default function App() {
   }, []);
 
   useEffect(() => {
+    const isLocalHost =
+      window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    if (connectAttempt === 0 && !isLocalHost) {
+      return;
+    }
     return connectToCuda(cudaUrl);
   }, [cudaUrl, connectAttempt, connectToCuda]);
 

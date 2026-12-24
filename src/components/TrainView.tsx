@@ -57,7 +57,7 @@ export default function TrainView({
 
   useEffect(() => {
     let active = true;
-    fetch('/models/training_history.json')
+    fetch(`${import.meta.env.BASE_URL}models/training_history.json`)
       .then((res) => (res.ok ? res.json() : Promise.reject(new Error('No saved run'))))
       .then((data: GenerationSnapshot[]) => {
         if (!active || !Array.isArray(data)) return;
@@ -68,7 +68,7 @@ export default function TrainView({
         if (active) setReplayError('No starter training_history.json found in public/models/.');
       });
 
-    fetch('/models/champion.json')
+    fetch(`${import.meta.env.BASE_URL}models/champion.json`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data: ModelWeightsJSON | null) => {
         if (active && data) setReplayChampion(data);
